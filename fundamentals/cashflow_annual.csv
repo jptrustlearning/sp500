@@ -2188,6 +2188,17 @@ APD,2025-09-30,Issuance Of Debt,4386700000.0
 APD,2025-09-30,Operating Cash Flow,3256800000.0
 APD,2025-09-30,Repayment Of Debt,-429900000.0
 APD,2025-09-30,Stock Based Compensation,76400000.0
+APD,2026-09-30,Capital Expenditure,-4203900000.0
+APD,2026-09-30,Cash Dividends Paid,-1603100000.0
+APD,2026-09-30,Change In Working Capital,-102700000.0
+APD,2026-09-30,Depreciation And Amortization,1521900000.0
+APD,2026-09-30,Financing Cash Flow,-1066200000.0
+APD,2026-09-30,Free Cash Flow,476800000.0
+APD,2026-09-30,Investing Cash Flow,-4146000000.0
+APD,2026-09-30,Issuance Of Debt,827300000.0
+APD,2026-09-30,Operating Cash Flow,4680700000.0
+APD,2026-09-30,Repayment Of Debt,-686600000.0
+APD,2026-09-30,Stock Based Compensation,50400000.0
 APH,2021-12-31,Capital Expenditure,
 APH,2021-12-31,Cash Dividends Paid,
 APH,2021-12-31,Change In Working Capital,
@@ -23928,6 +23939,18 @@ PTC,2025-09-30,Operating Cash Flow,867696000.0
 PTC,2025-09-30,Repayment Of Debt,-1412958000.0
 PTC,2025-09-30,Repurchase Of Capital Stock,-299998000.0
 PTC,2025-09-30,Stock Based Compensation,216205000.0
+PTC,2026-09-30,Capital Expenditure,-25948000.0
+PTC,2026-09-30,Change In Working Capital,-141435000.0
+PTC,2026-09-30,Depreciation And Amortization,132588000.0
+PTC,2026-09-30,Financing Cash Flow,-1262498000.0
+PTC,2026-09-30,Free Cash Flow,872661000.0
+PTC,2026-09-30,Investing Cash Flow,419450000.0
+PTC,2026-09-30,Issuance Of Capital Stock,25470000.0
+PTC,2026-09-30,Issuance Of Debt,788750000.0
+PTC,2026-09-30,Operating Cash Flow,898609000.0
+PTC,2026-09-30,Repayment Of Debt,-377500000.0
+PTC,2026-09-30,Repurchase Of Capital Stock,-1624910000.0
+PTC,2026-09-30,Stock Based Compensation,252092000.0
 PWR,2021-12-31,Capital Expenditure,
 PWR,2021-12-31,Cash Dividends Paid,
 PWR,2021-12-31,Change In Working Capital,
@@ -24522,6 +24545,66 @@ RJF,2025-09-30,Operating Cash Flow,2434000000.0
 RJF,2025-09-30,Repayment Of Debt,-1098000000.0
 RJF,2025-09-30,Repurchase Of Capital Stock,-1267000000.0
 RJF,2025-09-30,Stock Based Compensation,254000000.0
+RKT,2021-12-31,Capital Expenditure,
+RKT,2021-12-31,Change In Working Capital,
+RKT,2021-12-31,Depreciation And Amortization,
+RKT,2021-12-31,Financing Cash Flow,
+RKT,2021-12-31,Free Cash Flow,
+RKT,2021-12-31,Investing Cash Flow,
+RKT,2021-12-31,Issuance Of Capital Stock,
+RKT,2021-12-31,Issuance Of Debt,
+RKT,2021-12-31,Operating Cash Flow,
+RKT,2021-12-31,Repayment Of Debt,
+RKT,2021-12-31,Repurchase Of Capital Stock,-231584000.0
+RKT,2021-12-31,Stock Based Compensation,
+RKT,2022-12-31,Capital Expenditure,-107764000.0
+RKT,2022-12-31,Change In Working Capital,-479488000.0
+RKT,2022-12-31,Depreciation And Amortization,94020000.0
+RKT,2022-12-31,Financing Cash Flow,-12823786000.0
+RKT,2022-12-31,Free Cash Flow,10715731000.0
+RKT,2022-12-31,Investing Cash Flow,578742000.0
+RKT,2022-12-31,Issuance Of Capital Stock,37760000.0
+RKT,2022-12-31,Issuance Of Debt,720000.0
+RKT,2022-12-31,Operating Cash Flow,10823495000.0
+RKT,2022-12-31,Repayment Of Debt,-10501795000.0
+RKT,2022-12-31,Repurchase Of Capital Stock,-177700000.0
+RKT,2022-12-31,Stock Based Compensation,216001000.0
+RKT,2023-12-31,Capital Expenditure,-161000000.0
+RKT,2023-12-31,Change In Working Capital,-172000000.0
+RKT,2023-12-31,Depreciation And Amortization,110000000.0
+RKT,2023-12-31,Financing Cash Flow,-624000000.0
+RKT,2023-12-31,Free Cash Flow,-50000000.0
+RKT,2023-12-31,Investing Cash Flow,861000000.0
+RKT,2023-12-31,Issuance Of Capital Stock,25000000.0
+RKT,2023-12-31,Issuance Of Debt,0.0
+RKT,2023-12-31,Operating Cash Flow,111000000.0
+RKT,2023-12-31,Repayment Of Debt,-651000000.0
+RKT,2023-12-31,Repurchase Of Capital Stock,0.0
+RKT,2023-12-31,Stock Based Compensation,180000000.0
+RKT,2024-12-31,Capital Expenditure,-806000000.0
+RKT,2024-12-31,Change In Working Capital,134000000.0
+RKT,2024-12-31,Depreciation And Amortization,113000000.0
+RKT,2024-12-31,Financing Cash Flow,3279000000.0
+RKT,2024-12-31,Free Cash Flow,-3436000000.0
+RKT,2024-12-31,Investing Cash Flow,-496000000.0
+RKT,2024-12-31,Issuance Of Capital Stock,41000000.0
+RKT,2024-12-31,Issuance Of Debt,3231000000.0
+RKT,2024-12-31,Operating Cash Flow,-2630000000.0
+RKT,2024-12-31,Repayment Of Debt,-2000000.0
+RKT,2024-12-31,Repurchase Of Capital Stock,0.0
+RKT,2024-12-31,Stock Based Compensation,145000000.0
+RKT,2025-12-31,Capital Expenditure,-641000000.0
+RKT,2025-12-31,Change In Working Capital,502000000.0
+RKT,2025-12-31,Depreciation And Amortization,290000000.0
+RKT,2025-12-31,Financing Cash Flow,8103000000.0
+RKT,2025-12-31,Free Cash Flow,-4568000000.0
+RKT,2025-12-31,Investing Cash Flow,-2532000000.0
+RKT,2025-12-31,Issuance Of Capital Stock,55000000.0
+RKT,2025-12-31,Issuance Of Debt,8835000000.0
+RKT,2025-12-31,Operating Cash Flow,-3927000000.0
+RKT,2025-12-31,Repayment Of Debt,-103000000.0
+RKT,2025-12-31,Repurchase Of Capital Stock,
+RKT,2025-12-31,Stock Based Compensation,343000000.0
 RL,2022-03-31,Capital Expenditure,-166900000.0
 RL,2022-03-31,Cash Dividends Paid,-150000000.0
 RL,2022-03-31,Change In Working Capital,-169600000.0
@@ -25685,6 +25768,66 @@ SMCI,2026-06-30,Operating Cash Flow,-6809886000.0
 SMCI,2026-06-30,Repayment Of Debt,-520510000.0
 SMCI,2026-06-30,Repurchase Of Capital Stock,-996000.0
 SMCI,2026-06-30,Stock Based Compensation,412115000.0
+SN,2021-12-31,Capital Expenditure,
+SN,2021-12-31,Cash Dividends Paid,
+SN,2021-12-31,Change In Working Capital,
+SN,2021-12-31,Depreciation And Amortization,
+SN,2021-12-31,Financing Cash Flow,
+SN,2021-12-31,Free Cash Flow,
+SN,2021-12-31,Investing Cash Flow,
+SN,2021-12-31,Issuance Of Debt,
+SN,2021-12-31,Operating Cash Flow,
+SN,2021-12-31,Repayment Of Debt,
+SN,2021-12-31,Repurchase Of Capital Stock,0.0
+SN,2021-12-31,Stock Based Compensation,
+SN,2022-12-31,Capital Expenditure,-94434000.0
+SN,2022-12-31,Cash Dividends Paid,-45438000.0
+SN,2022-12-31,Change In Working Capital,-128192000.0
+SN,2022-12-31,Depreciation And Amortization,86708000.0
+SN,2022-12-31,Financing Cash Flow,-160170000.0
+SN,2022-12-31,Free Cash Flow,110530000.0
+SN,2022-12-31,Investing Cash Flow,-52384000.0
+SN,2022-12-31,Issuance Of Debt,259854000.0
+SN,2022-12-31,Operating Cash Flow,204964000.0
+SN,2022-12-31,Repayment Of Debt,-310000000.0
+SN,2022-12-31,Repurchase Of Capital Stock,0.0
+SN,2022-12-31,Stock Based Compensation,5509000.0
+SN,2023-12-31,Capital Expenditure,-131801000.0
+SN,2023-12-31,Cash Dividends Paid,-585471000.0
+SN,2023-12-31,Change In Working Capital,-54945000.0
+SN,2023-12-31,Depreciation And Amortization,103821000.0
+SN,2023-12-31,Financing Cash Flow,-234868000.0
+SN,2023-12-31,Free Cash Flow,148800000.0
+SN,2023-12-31,Investing Cash Flow,-118075000.0
+SN,2023-12-31,Issuance Of Debt,800653000.0
+SN,2023-12-31,Operating Cash Flow,280601000.0
+SN,2023-12-31,Repayment Of Debt,-442563000.0
+SN,2023-12-31,Repurchase Of Capital Stock,-4322000.0
+SN,2023-12-31,Stock Based Compensation,46966000.0
+SN,2024-12-31,Capital Expenditure,-151181000.0
+SN,2024-12-31,Cash Dividends Paid,0.0
+SN,2024-12-31,Change In Working Capital,-177427000.0
+SN,2024-12-31,Depreciation And Amortization,123109000.0
+SN,2024-12-31,Financing Cash Flow,-81221000.0
+SN,2024-12-31,Free Cash Flow,295439000.0
+SN,2024-12-31,Investing Cash Flow,-151181000.0
+SN,2024-12-31,Issuance Of Debt,0.0
+SN,2024-12-31,Operating Cash Flow,446620000.0
+SN,2024-12-31,Repayment Of Debt,-25313000.0
+SN,2024-12-31,Repurchase Of Capital Stock,
+SN,2024-12-31,Stock Based Compensation,84531000.0
+SN,2025-12-31,Capital Expenditure,-159779000.0
+SN,2025-12-31,Cash Dividends Paid,0.0
+SN,2025-12-31,Change In Working Capital,-334478000.0
+SN,2025-12-31,Depreciation And Amortization,139631000.0
+SN,2025-12-31,Financing Cash Flow,-77081000.0
+SN,2025-12-31,Free Cash Flow,474353000.0
+SN,2025-12-31,Investing Cash Flow,-159779000.0
+SN,2025-12-31,Issuance Of Debt,0.0
+SN,2025-12-31,Operating Cash Flow,634132000.0
+SN,2025-12-31,Repayment Of Debt,-40500000.0
+SN,2025-12-31,Repurchase Of Capital Stock,
+SN,2025-12-31,Stock Based Compensation,43872000.0
 SNA,2021-12-31,Capital Expenditure,
 SNA,2021-12-31,Cash Dividends Paid,
 SNA,2021-12-31,Change In Working Capital,

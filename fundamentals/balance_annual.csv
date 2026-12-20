@@ -3520,6 +3520,26 @@ APD,2025-09-30,Total Assets,41059500000.0
 APD,2025-09-30,Total Debt,18406200000.0
 APD,2025-09-30,Total Liabilities Net Minority Interest,23709700000.0
 APD,2025-09-30,Working Capital,1607200000.0
+APD,2026-09-30,Accounts Payable,1286500000.0
+APD,2026-09-30,Accounts Receivable,1840200000.0
+APD,2026-09-30,Cash And Cash Equivalents,1331700000.0
+APD,2026-09-30,Current Assets,5016400000.0
+APD,2026-09-30,Current Liabilities,4708900000.0
+APD,2026-09-30,Goodwill And Other Intangible Assets,1211300000.0
+APD,2026-09-30,Inventory,741200000.0
+APD,2026-09-30,Invested Capital,32059600000.0
+APD,2026-09-30,Long Term Debt,16780100000.0
+APD,2026-09-30,Net Debt,16447100000.0
+APD,2026-09-30,Net PPE,26048000000.0
+APD,2026-09-30,Net Tangible Assets,13069500000.0
+APD,2026-09-30,Ordinary Shares Number,222690003.0
+APD,2026-09-30,Retained Earnings,16479300000.0
+APD,2026-09-30,Share Issued,222690003.0
+APD,2026-09-30,Stockholders Equity,14280800000.0
+APD,2026-09-30,Total Assets,41209800000.0
+APD,2026-09-30,Total Debt,18295200000.0
+APD,2026-09-30,Total Liabilities Net Minority Interest,24059000000.0
+APD,2026-09-30,Working Capital,307500000.0
 APH,2021-12-31,Accounts Payable,
 APH,2021-12-31,Accounts Receivable,
 APH,2021-12-31,Cash And Cash Equivalents,
@@ -38197,6 +38217,25 @@ PTC,2025-09-30,Total Assets,6617172000.0
 PTC,2025-09-30,Total Debt,1369867000.0
 PTC,2025-09-30,Total Liabilities Net Minority Interest,2790943000.0
 PTC,2025-09-30,Working Capital,145963000.0
+PTC,2026-09-30,Accounts Payable,45229000.0
+PTC,2026-09-30,Accounts Receivable,1107131000.0
+PTC,2026-09-30,Cash And Cash Equivalents,232852000.0
+PTC,2026-09-30,Current Assets,1643642000.0
+PTC,2026-09-30,Current Liabilities,1405597000.0
+PTC,2026-09-30,Goodwill And Other Intangible Assets,4139199000.0
+PTC,2026-09-30,Invested Capital,5021945000.0
+PTC,2026-09-30,Long Term Debt,1584763000.0
+PTC,2026-09-30,Net Debt,1376911000.0
+PTC,2026-09-30,Net PPE,192135000.0
+PTC,2026-09-30,Net Tangible Assets,-727017000.0
+PTC,2026-09-30,Ordinary Shares Number,108632228.0
+PTC,2026-09-30,Retained Earnings,3116891000.0
+PTC,2026-09-30,Share Issued,108632228.0
+PTC,2026-09-30,Stockholders Equity,3412182000.0
+PTC,2026-09-30,Total Assets,6712556000.0
+PTC,2026-09-30,Total Debt,1796831000.0
+PTC,2026-09-30,Total Liabilities Net Minority Interest,3300374000.0
+PTC,2026-09-30,Working Capital,238045000.0
 PWR,2021-12-31,Accounts Payable,
 PWR,2021-12-31,Accounts Receivable,
 PWR,2021-12-31,Cash And Cash Equivalents,
@@ -39077,6 +39116,81 @@ RJF,2025-09-30,Stockholders Equity,12503000000.0
 RJF,2025-09-30,Total Assets,88230000000.0
 RJF,2025-09-30,Total Debt,4220000000.0
 RJF,2025-09-30,Total Liabilities Net Minority Interest,75726000000.0
+RKT,2021-12-31,Accounts Payable,
+RKT,2021-12-31,Cash And Cash Equivalents,
+RKT,2021-12-31,Goodwill And Other Intangible Assets,
+RKT,2021-12-31,Invested Capital,
+RKT,2021-12-31,Long Term Debt,
+RKT,2021-12-31,Net Debt,
+RKT,2021-12-31,Net PPE,
+RKT,2021-12-31,Net Tangible Assets,
+RKT,2021-12-31,Ordinary Shares Number,
+RKT,2021-12-31,Retained Earnings,
+RKT,2021-12-31,Share Issued,
+RKT,2021-12-31,Stockholders Equity,
+RKT,2021-12-31,Total Assets,
+RKT,2021-12-31,Total Debt,
+RKT,2021-12-31,Total Liabilities Net Minority Interest,
+RKT,2022-12-31,Accounts Payable,116331000.0
+RKT,2022-12-31,Cash And Cash Equivalents,722293000.0
+RKT,2022-12-31,Goodwill And Other Intangible Assets,8205868000.0
+RKT,2022-12-31,Invested Capital,6100001000.0
+RKT,2022-12-31,Long Term Debt,4850415000.0
+RKT,2022-12-31,Net Debt,4801004000.0
+RKT,2022-12-31,Net PPE,640381000.0
+RKT,2022-12-31,Net Tangible Assets,-7629164000.0
+RKT,2022-12-31,Ordinary Shares Number,123491606.0
+RKT,2022-12-31,Retained Earnings,300394000.0
+RKT,2022-12-31,Share Issued,123491606.0
+RKT,2022-12-31,Stockholders Equity,576704000.0
+RKT,2022-12-31,Total Assets,20082212000.0
+RKT,2022-12-31,Total Debt,5946066000.0
+RKT,2022-12-31,Total Liabilities Net Minority Interest,11606663000.0
+RKT,2023-12-31,Accounts Payable,171350000.0
+RKT,2023-12-31,Cash And Cash Equivalents,1108466000.0
+RKT,2023-12-31,Goodwill And Other Intangible Assets,7676552000.0
+RKT,2023-12-31,Invested Capital,5478670000.0
+RKT,2023-12-31,Long Term Debt,4534462000.0
+RKT,2023-12-31,Net Debt,3745304000.0
+RKT,2023-12-31,Net PPE,598552000.0
+RKT,2023-12-31,Net Tangible Assets,-7051652000.0
+RKT,2023-12-31,Ordinary Shares Number,135814173.0
+RKT,2023-12-31,Retained Earnings,284296000.0
+RKT,2023-12-31,Share Issued,135814173.0
+RKT,2023-12-31,Stockholders Equity,624900000.0
+RKT,2023-12-31,Total Assets,19231740000.0
+RKT,2023-12-31,Total Debt,5247652000.0
+RKT,2023-12-31,Total Liabilities Net Minority Interest,10930030000.0
+RKT,2024-12-31,Accounts Payable,182000000.0
+RKT,2024-12-31,Cash And Cash Equivalents,1273000000.0
+RKT,2024-12-31,Goodwill And Other Intangible Assets,8860000000.0
+RKT,2024-12-31,Invested Capital,5594000000.0
+RKT,2024-12-31,Long Term Debt,4732000000.0
+RKT,2024-12-31,Net Debt,3619000000.0
+RKT,2024-12-31,Net PPE,496000000.0
+RKT,2024-12-31,Net Tangible Assets,-8158000000.0
+RKT,2024-12-31,Ordinary Shares Number,146028193.0
+RKT,2024-12-31,Retained Earnings,313000000.0
+RKT,2024-12-31,Share Issued,146028193.0
+RKT,2024-12-31,Stockholders Equity,702000000.0
+RKT,2024-12-31,Total Assets,24510000000.0
+RKT,2024-12-31,Total Debt,4892000000.0
+RKT,2024-12-31,Total Liabilities Net Minority Interest,15467000000.0
+RKT,2025-12-31,Accounts Payable,285000000.0
+RKT,2025-12-31,Cash And Cash Equivalents,2696000000.0
+RKT,2025-12-31,Goodwill And Other Intangible Assets,32277000000.0
+RKT,2025-12-31,Invested Capital,38459000000.0
+RKT,2025-12-31,Long Term Debt,12282000000.0
+RKT,2025-12-31,Net Debt,12865000000.0
+RKT,2025-12-31,Net PPE,552000000.0
+RKT,2025-12-31,Net Tangible Assets,-9379000000.0
+RKT,2025-12-31,Ordinary Shares Number,2818157446.0
+RKT,2025-12-31,Retained Earnings,124000000.0
+RKT,2025-12-31,Share Issued,2818157446.0
+RKT,2025-12-31,Stockholders Equity,22898000000.0
+RKT,2025-12-31,Total Assets,60685000000.0
+RKT,2025-12-31,Total Debt,15561000000.0
+RKT,2025-12-31,Total Liabilities Net Minority Interest,37787000000.0
 RL,2022-03-31,Accounts Payable,448700000.0
 RL,2022-03-31,Accounts Receivable,405400000.0
 RL,2022-03-31,Cash And Cash Equivalents,1863800000.0
@@ -40931,6 +41045,106 @@ SMCI,2026-06-30,Total Assets,29945467000.0
 SMCI,2026-06-30,Total Debt,8760913000.0
 SMCI,2026-06-30,Total Liabilities Net Minority Interest,15465851000.0
 SMCI,2026-06-30,Working Capital,20566146000.0
+SN,2021-12-31,Accounts Payable,
+SN,2021-12-31,Accounts Receivable,
+SN,2021-12-31,Cash And Cash Equivalents,
+SN,2021-12-31,Current Assets,
+SN,2021-12-31,Current Liabilities,
+SN,2021-12-31,Goodwill And Other Intangible Assets,
+SN,2021-12-31,Inventory,
+SN,2021-12-31,Invested Capital,
+SN,2021-12-31,Long Term Debt,
+SN,2021-12-31,Net Debt,259993000.0
+SN,2021-12-31,Net PPE,
+SN,2021-12-31,Net Tangible Assets,
+SN,2021-12-31,Ordinary Shares Number,
+SN,2021-12-31,Retained Earnings,
+SN,2021-12-31,Share Issued,
+SN,2021-12-31,Stockholders Equity,
+SN,2021-12-31,Total Assets,
+SN,2021-12-31,Total Debt,
+SN,2021-12-31,Total Liabilities Net Minority Interest,
+SN,2021-12-31,Working Capital,
+SN,2022-12-31,Accounts Payable,328122000.0
+SN,2022-12-31,Accounts Receivable,766503000.0
+SN,2022-12-31,Cash And Cash Equivalents,192890000.0
+SN,2022-12-31,Current Assets,1715692000.0
+SN,2022-12-31,Current Liabilities,968698000.0
+SN,2022-12-31,Goodwill And Other Intangible Assets,1332857000.0
+SN,2022-12-31,Inventory,548588000.0
+SN,2022-12-31,Invested Capital,2264430000.0
+SN,2022-12-31,Long Term Debt,349169000.0
+SN,2022-12-31,Net Debt,243251000.0
+SN,2022-12-31,Net PPE,204662000.0
+SN,2022-12-31,Net Tangible Assets,495432000.0
+SN,2022-12-31,Ordinary Shares Number,138982872.0
+SN,2022-12-31,Retained Earnings,896738000.0
+SN,2022-12-31,Share Issued,138982872.0
+SN,2022-12-31,Stockholders Equity,1828289000.0
+SN,2022-12-31,Total Assets,3294891000.0
+SN,2022-12-31,Total Debt,510958000.0
+SN,2022-12-31,Total Liabilities Net Minority Interest,1466602000.0
+SN,2022-12-31,Working Capital,746994000.0
+SN,2023-12-31,Accounts Payable,459651000.0
+SN,2023-12-31,Accounts Receivable,985172000.0
+SN,2023-12-31,Cash And Cash Equivalents,154061000.0
+SN,2023-12-31,Current Assets,1897284000.0
+SN,2023-12-31,Current Liabilities,1125132000.0
+SN,2023-12-31,Goodwill And Other Intangible Assets,1312019000.0
+SN,2023-12-31,Inventory,699740000.0
+SN,2023-12-31,Invested Capital,2278533000.0
+SN,2023-12-31,Long Term Debt,775483000.0
+SN,2023-12-31,Net Debt,645579000.0
+SN,2023-12-31,Net PPE,229585000.0
+SN,2023-12-31,Net Tangible Assets,166874000.0
+SN,2023-12-31,Ordinary Shares Number,139083369.0
+SN,2023-12-31,Retained Earnings,470319000.0
+SN,2023-12-31,Share Issued,139083369.0
+SN,2023-12-31,Stockholders Equity,1478893000.0
+SN,2023-12-31,Total Assets,3487070000.0
+SN,2023-12-31,Total Debt,871073000.0
+SN,2023-12-31,Total Liabilities Net Minority Interest,2008177000.0
+SN,2023-12-31,Working Capital,772152000.0
+SN,2024-12-31,Accounts Payable,612031000.0
+SN,2024-12-31,Accounts Receivable,1266595000.0
+SN,2024-12-31,Cash And Cash Equivalents,363669000.0
+SN,2024-12-31,Current Assets,2644261000.0
+SN,2024-12-31,Current Liabilities,1529452000.0
+SN,2024-12-31,Goodwill And Other Intangible Assets,1297459000.0
+SN,2024-12-31,Inventory,899989000.0
+SN,2024-12-31,Invested Capital,2711455000.0
+SN,2024-12-31,Long Term Debt,736139000.0
+SN,2024-12-31,Net Debt,411814000.0
+SN,2024-12-31,Net PPE,357721000.0
+SN,2024-12-31,Net Tangible Assets,638513000.0
+SN,2024-12-31,Ordinary Shares Number,140347436.0
+SN,2024-12-31,Retained Earnings,909024000.0
+SN,2024-12-31,Share Issued,140347436.0
+SN,2024-12-31,Stockholders Equity,1935972000.0
+SN,2024-12-31,Total Assets,4394159000.0
+SN,2024-12-31,Total Debt,938993000.0
+SN,2024-12-31,Total Liabilities Net Minority Interest,2458187000.0
+SN,2024-12-31,Working Capital,1114809000.0
+SN,2025-12-31,Accounts Payable,679534000.0
+SN,2025-12-31,Accounts Receivable,1667143000.0
+SN,2025-12-31,Cash And Cash Equivalents,777289000.0
+SN,2025-12-31,Current Assets,3611265000.0
+SN,2025-12-31,Current Liabilities,1773615000.0
+SN,2025-12-31,Goodwill And Other Intangible Assets,1285918000.0
+SN,2025-12-31,Inventory,1002205000.0
+SN,2025-12-31,Invested Capital,3412350000.0
+SN,2025-12-31,Long Term Debt,696795000.0
+SN,2025-12-31,Net Debt,
+SN,2025-12-31,Net PPE,374713000.0
+SN,2025-12-31,Net Tangible Assets,1390293000.0
+SN,2025-12-31,Ordinary Shares Number,141158026.0
+SN,2025-12-31,Retained Earnings,1610398000.0
+SN,2025-12-31,Share Issued,141158026.0
+SN,2025-12-31,Stockholders Equity,2676211000.0
+SN,2025-12-31,Total Assets,5349434000.0
+SN,2025-12-31,Total Debt,901523000.0
+SN,2025-12-31,Total Liabilities Net Minority Interest,2673223000.0
+SN,2025-12-31,Working Capital,1837650000.0
 SNA,2021-12-31,Accounts Payable,
 SNA,2021-12-31,Accounts Receivable,
 SNA,2021-12-31,Cash And Cash Equivalents,
@@ -44936,9 +45150,9 @@ TSN,2026-09-30,Long Term Debt,6902000000.0
 TSN,2026-09-30,Net Debt,6926000000.0
 TSN,2026-09-30,Net PPE,8561000000.0
 TSN,2026-09-30,Net Tangible Assets,2724000000.0
-TSN,2026-09-30,Ordinary Shares Number,346801512.0
+TSN,2026-09-30,Ordinary Shares Number,347009005.0
 TSN,2026-09-30,Retained Earnings,18394000000.0
-TSN,2026-09-30,Share Issued,346801512.0
+TSN,2026-09-30,Share Issued,347009005.0
 TSN,2026-09-30,Stockholders Equity,17614000000.0
 TSN,2026-09-30,Total Assets,35106000000.0
 TSN,2026-09-30,Total Debt,7750000000.0
